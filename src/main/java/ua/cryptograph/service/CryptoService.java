@@ -1,6 +1,6 @@
 package ua.cryptograph.service;
 
-import ua.cryptograph.Command;
+import ua.cryptograph.domain.Command;
 
 public class CryptoService {
     private final Encoder encoder;

@@ -1,10 +1,10 @@
 package ua.cryptograph.service;
 
 public class Encoder {
-    private  final String symbols ;
+    private final String alphabet;
 
-    public Encoder(String symbols) {
-        this.symbols = symbols;
+    public Encoder(String alphabet) {
+        this.alphabet = alphabet;
     }
 
     public String encode(String text, int key) {
@@ -24,14 +24,15 @@ public class Encoder {
     }
 
     private char encodeSymbol(char symbol, int key) {
-       throw new UnsupportedOperationException();
+        throw new UnsupportedOperationException();
     }
 
-    private int getCharIndex(char symbol){
-        return symbols.indexOf(symbol);
+    private int getCharIndex(char symbol) {
+        return alphabet.indexOf(symbol);
     }
-// DRY
-    public String decode(String text, int key){
+
+    // DRY
+    public String decode(String text, int key) {
         throw new UnsupportedOperationException();
     }
 }
